@@ -55,7 +55,7 @@ if (score === 0) {
     `it's okay! my questions didn't make any sense. please dont give me an F`,
   );
 } else if (score === 3) {
-  alert(`great minds think alike`);
+  alert(`this is literally impossible`);
 } else {
   alert(`i expected a 0`);
 }
